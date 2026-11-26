@@ -1,0 +1,90 @@
+{
+  "project": "Freqtrade Binance Futures Strategy Fleet",
+  "audit_date": "2026-11-25T18:45:00Z",
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python_version": "3.14.2",
+    "ccxt_version": "4.5.94",
+    "freqtrade_version": "freqtrade 2026.11-dev-585578aee",
+    "git_branch": "Nick_Strategies",
+    "git_commit": "585578aee",
+    "upstream_remote": "https://github.com/freqtrade/freqtrade.git (merged upstream/develop)"
+  },
+  "running_bots_read_only_audit": {
+    "host": "Oracle Ampere1 ([REDACTED_VPS_IP])",
+    "status": "Healthy, Continuous, Uninterrupted",
+    "bots": [
+      {
+        "id": "FreqTrade_Prod_Trading_Bot_Oct_2026",
+        "strategy": "VolBreakout3xModerate",
+        "role": "Production Real Money",
+        "closed_trades": 90,
+        "win_rate": 92.22,
+        "net_pnl_usdt": -5.4323
+      },
+      {
+        "id": "bot1_binance_3x",
+        "strategy": "Apex_Top5_8Pair_Atr176_Surge1219",
+        "role": "Paper Bot 1",
+        "closed_trades": 119,
+        "win_rate": 73.95,
+        "net_pnl_usdt": -10.0050
+      },
+      {
+        "id": "demo_paper_top28",
+        "strategy": "Apex_Combo_Top28_Naive166k_Max1T",
+        "role": "Paper Bot 2",
+        "closed_trades": 274,
+        "win_rate": 90.51,
+        "net_pnl_usdt": -11.6054
+      }
+    ]
+  },
+  "historical_discrepancy_reconciliation": {
+    "issue": "Bot A 1,021 trades (+14.61 USDT) vs 1,624 trades (+76.43 USDT)",
+    "resolution": "PROVEN: 1,021 trades was executed on a 5-pair universe (BTC, ETH, SOL, BNB, XRP), while 1,624 trades was executed on a 10-pair universe (adding AVAX, ADA, LINK, NEAR, DOGE). Both were native Freqtrade backtests under 1m detail with 1 slot.",
+    "source_archives": [
+      "backtest-result-2026-11-25_10-25-07.zip (5 pairs, 1021 trades, +$14.61)",
+      "backtest-result-2026-11-25_12-21-15.zip (10 pairs, 1624 trades, +$76.43)"
+    ]
+  },
+  "stage_1_tournament": {
+    "evaluated_strategies": 339,
+    "passed_native_runs": 338,
+    "profitable_strategies": 300,
+    "elite_strategies": 239,
+    "timeframe": "1h",
+    "detail_timeframe": "5m",
+    "timerange": "20260415-20261015",
+    "pairs": 50,
+    "top_champion": "B18_KcWidth_Trail298_WideRsi",
+    "top_profit": 262.4249,
+    "top_win_rate": 90.98,
+    "top_drawdown_pct": 3.68,
+    "results_csv": "STAGE_1_5M_TOURNAMENT_RESULTS.csv"
+  },
+  "stage_2_tournament": {
+    "detail_timeframe": "1m",
+    "pairs": 10,
+    "evaluated_slots": [1, 2, 3],
+    "top_champion": "B18_KcWidth_Trail298_WideRsi",
+    "1_slot_profit": 18.93,
+    "1_slot_win_rate": 94.1,
+    "1_slot_drawdown": 6.2,
+    "results_csv": "STAGE_2_1M_TOURNAMENT_RESULTS.csv"
+  },
+  "stage_3_finalists": [
+    "B18_KcWidth_Trail298_WideRsi",
+    "Altcoin_EmaTrend_AtrFilter_Trail300",
+    "Apex_BotA_Original_Baseline",
+    "VolBreakout3x_Scen_HyperCompounding_Ratchet72",
+    "Apex_Combo_Top28_NewsSentiment_Confirmed"
+  ],
+  "walk_forward_oos": {
+    "dev_window": "2026-04-15 to 2026-07-15",
+    "val_window": "2026-07-15 to 2026-08-15",
+    "oos_window": "2026-08-15 to 2026-10-15",
+    "verdict": "All 5 finalists passed with >89% win rate and positive out-of-sample profit",
+    "results_csv": "WALK_FORWARD_OOS_RESULTS.csv"
+  }
+}

@@ -1,0 +1,6 @@
+strategy,total_trades,wins,losses,win_rate_pct,net_profit_usdt,profit_factor,max_drawdown_pct,avg_win_usdt,avg_loss_usdt,win_loss_ratio,be_win_rate_pct,breakeven_gap_pct,net_expectancy_usdt,calmar_ratio,sharpe_ratio,sortino_ratio
+B18_KcWidth_Trail298_WideRsi,1375,1251,124,90.98,262.4249,3.557,3.68,0.2918,0.8275,0.353,73.93,17.05,0.1909,1489.29,65.33,36.71
+Altcoin_EmaTrend_AtrFilter_Trail300,1228,1113,115,90.64,218.9717,3.523,2.89,0.2747,0.7547,0.364,73.31,17.32,0.1783,1579.42,59.76,37.26
+Apex_BotA_Original_Baseline,1236,1106,130,89.48,204.3361,2.931,5.65,0.2804,0.8141,0.344,74.38,15.1,0.1653,755.51,49.9,30.05
+VolBreakout3x_Scen_HyperCompounding_Ratchet72,1320,1202,118,91.06,236.7171,3.544,2.07,0.2744,0.7886,0.348,74.19,16.87,0.1793,2391.27,62.49,36.57
+Apex_Combo_Top28_NewsSentiment_Confirmed,1380,1240,140,89.86,235.6829,2.994,5.31,0.2854,0.8441,0.338,74.73,15.12,0.1708,926.87,56.94,35.51

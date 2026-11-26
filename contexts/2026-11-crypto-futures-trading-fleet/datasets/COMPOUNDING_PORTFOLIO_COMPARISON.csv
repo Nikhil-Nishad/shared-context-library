@@ -1,0 +1,31 @@
+strategy,allocation_model,deployable_equity_ratio,concurrent_slots,per_trade_margin_pct,starting_wallet,final_wallet_usdt,total_return_pct,max_drawdown_pct,calmar_ratio
+B18_KcWidth_Trail298_WideRsi,Model A (80% Deploy / 20% Reserve),0.8,1,80.0,50.0,24443149634.35,48886299168.7,57.76,846409439.99
+B18_KcWidth_Trail298_WideRsi,Model A (80% Deploy / 20% Reserve),0.8,2,40.0,50.0,1424996.4,2849892.8,33.15,85977.97
+B18_KcWidth_Trail298_WideRsi,Model A (80% Deploy / 20% Reserve),0.8,3,26.7,50.0,49245.41,98390.8,23.12,4256.1
+B18_KcWidth_Trail298_WideRsi,Model B (100% Aggressive Deploy),1.0,1,100.0,50.0,2598619804675.73,5197239609251.5,67.31,77210088986.81
+B18_KcWidth_Trail298_WideRsi,Model B (100% Aggressive Deploy),1.0,2,50.0,50.0,17136222.2,34272344.4,40.04,855884.44
+B18_KcWidth_Trail298_WideRsi,Model B (100% Aggressive Deploy),1.0,3,33.3,50.0,266744.53,533389.1,28.25,18878.27
+Altcoin_EmaTrend_AtrFilter_Trail300,Model A (80% Deploy / 20% Reserve),0.8,1,80.0,50.0,985288444.41,1970576788.8,40.43,48739761.71
+Altcoin_EmaTrend_AtrFilter_Trail300,Model A (80% Deploy / 20% Reserve),0.8,2,40.0,50.0,266572.35,533044.7,22.17,24044.33
+Altcoin_EmaTrend_AtrFilter_Trail300,Model A (80% Deploy / 20% Reserve),0.8,3,26.7,50.0,15879.24,31658.5,15.24,2077.49
+Altcoin_EmaTrend_AtrFilter_Trail300,Model B (100% Aggressive Deploy),1.0,1,100.0,50.0,51886349619.66,103772699139.3,48.25,2150739528.82
+Altcoin_EmaTrend_AtrFilter_Trail300,Model B (100% Aggressive Deploy),1.0,2,50.0,50.0,2152685.76,4305271.5,27.08,158975.82
+Altcoin_EmaTrend_AtrFilter_Trail300,Model B (100% Aggressive Deploy),1.0,3,33.3,50.0,65390.09,130680.2,18.76,6966.11
+Apex_BotA_Original_Baseline,Model A (80% Deploy / 20% Reserve),0.8,1,80.0,50.0,260956935.79,521913771.6,69.72,7486364.2
+Apex_BotA_Original_Baseline,Model A (80% Deploy / 20% Reserve),0.8,2,40.0,50.0,143242.52,286385.0,43.24,6622.48
+Apex_BotA_Original_Baseline,Model A (80% Deploy / 20% Reserve),0.8,3,26.7,50.0,10584.01,21068.0,31.02,679.12
+Apex_BotA_Original_Baseline,Model B (100% Aggressive Deploy),1.0,1,100.0,50.0,9251368599.45,18502737098.9,78.49,235733312.41
+Apex_BotA_Original_Baseline,Model B (100% Aggressive Deploy),1.0,2,50.0,50.0,978092.62,1956085.2,51.18,38216.17
+Apex_BotA_Original_Baseline,Model B (100% Aggressive Deploy),1.0,3,33.3,50.0,39177.96,78255.9,37.38,2093.54
+VolBreakout3x_Scen_HyperCompounding_Ratchet72,Model A (80% Deploy / 20% Reserve),0.8,1,80.0,50.0,3654335344.47,7308670588.9,39.5,185016678.77
+VolBreakout3x_Scen_HyperCompounding_Ratchet72,Model A (80% Deploy / 20% Reserve),0.8,2,40.0,50.0,528485.34,1056870.7,20.43,51740.64
+VolBreakout3x_Scen_HyperCompounding_Ratchet72,Model A (80% Deploy / 20% Reserve),0.8,3,26.7,50.0,25207.19,50314.4,13.75,3659.77
+VolBreakout3x_Scen_HyperCompounding_Ratchet72,Model B (100% Aggressive Deploy),1.0,1,100.0,50.0,256308562808.08,512617125516.2,48.42,10587594360.01
+VolBreakout3x_Scen_HyperCompounding_Ratchet72,Model B (100% Aggressive Deploy),1.0,2,50.0,50.0,5020894.44,10041688.9,25.34,396321.33
+VolBreakout3x_Scen_HyperCompounding_Ratchet72,Model B (100% Aggressive Deploy),1.0,3,33.3,50.0,116092.27,232084.5,17.11,13568.21
+Apex_Combo_Top28_NewsSentiment_Confirmed,Model A (80% Deploy / 20% Reserve),0.8,1,80.0,50.0,2833806679.93,5667613259.9,69.15,81957816.08
+Apex_Combo_Top28_NewsSentiment_Confirmed,Model A (80% Deploy / 20% Reserve),0.8,2,40.0,50.0,486748.05,973396.1,42.74,22776.75
+Apex_Combo_Top28_NewsSentiment_Confirmed,Model A (80% Deploy / 20% Reserve),0.8,3,26.7,50.0,24086.09,48072.2,30.62,1570.18
+Apex_Combo_Top28_NewsSentiment_Confirmed,Model B (100% Aggressive Deploy),1.0,1,100.0,50.0,175519176931.68,351038353763.4,77.98,4501557308.49
+Apex_Combo_Top28_NewsSentiment_Confirmed,Model B (100% Aggressive Deploy),1.0,2,50.0,50.0,4469451.18,8938802.4,50.63,176539.11
+Apex_Combo_Top28_NewsSentiment_Confirmed,Model B (100% Aggressive Deploy),1.0,3,33.3,50.0,109040.17,217980.3,36.92,5904.85

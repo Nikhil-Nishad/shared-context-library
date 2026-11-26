@@ -1,0 +1,345 @@
+strategy_class,source_file,strategy_family,timeframe,stoploss,trailing_stop,custom_stoploss,custom_exit,indicators,in_user_data_dir,compatibility
+Apex_1H_Keltner_AdaptiveATR,user_data/strategies/Apex_1H_Keltner_AdaptiveATR.py,Channel Breakout,1h,-0.04,False,True,False,ATR;EMA;RSI,True,Compatible
+Apex_1H_Keltner_Chandelier,user_data/strategies/Apex_1H_Keltner_Chandelier.py,Channel Breakout,1h,-0.04,False,True,False,ATR;EMA;RSI,True,Compatible
+Apex_1H_Keltner_MultiStage,user_data/strategies/Apex_1H_Keltner_MultiStage.py,Channel Breakout,1h,-0.03,False,True,False,ATR;EMA;RSI,True,Compatible
+Apex_1H_Keltner_Runner45_WideSL,user_data/strategies/Apex_1H_Keltner_Runner45_WideSL.py,Channel Breakout,1h,-0.1,False,True,False,ATR;EMA;RSI,True,Compatible
+Apex_1H_Keltner_TightTrail040,user_data/strategies/Apex_1H_Keltner_TightTrail040.py,Channel Breakout,1h,-0.04,False,True,False,ATR;EMA;RSI,True,Compatible
+Apex_1H_Pullback_MultiStage,user_data/strategies/Apex_1H_Pullback_MultiStage.py,Trend Following,1h,-0.035,False,True,False,ADX;ATR;EMA;RSI,True,Compatible
+Apex_1H_Pullback_TightTrail040,user_data/strategies/Apex_1H_Pullback_TightTrail040.py,Trend Following,1h,-0.04,False,True,False,ADX;ATR;EMA;RSI,True,Compatible
+Apex_1H_TrendPullback,user_data/strategies/Apex_1H_TrendPullback.py,Trend Following,1h,-0.04,False,True,False,ADX;ATR;EMA;RSI,True,Compatible
+Apex_1H_TrendPullback_SL03,user_data/strategies/Apex_1H_TrendPullback_SL03.py,Trend Following,1h,-0.03,False,True,False,ADX;ATR;EMA;RSI,True,Compatible
+Apex_Altcoin_AllStar10_Atr176_Surge1219_Warmup1464,user_data/strategies/Apex_Altcoin_AllStar10_Atr176_Surge1219_Warmup1464.py,Volatility Expansion,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_BotA_ModTrail18,user_data/strategies/Apex_BotA_ModTrail18.py,Apex Core,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_BotA_Original_Baseline,user_data/strategies/Apex_BotA_Original_Baseline.py,Apex Core,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_BotA_PureRoi40,user_data/strategies/Apex_BotA_PureRoi40.py,Apex Core,1h,-0.14,False,False,False,ATR;EMA;RSI,True,Compatible
+Apex_BotA_PureRoi40_SL08,user_data/strategies/Apex_BotA_PureRoi40_SL08.py,Apex Core,1h,-0.08,False,False,False,ATR;EMA;RSI,True,Compatible
+Apex_BotA_PureRoi40_SL10,user_data/strategies/Apex_BotA_PureRoi40_SL10.py,Apex Core,1h,-0.1,False,False,False,ATR;EMA;RSI,True,Compatible
+Apex_BotA_RoiLadder,user_data/strategies/Apex_BotA_RoiLadder.py,Apex Core,1h,-0.14,False,False,False,ATR;EMA;RSI,True,Compatible
+Apex_BotA_WideTrail25,user_data/strategies/Apex_BotA_WideTrail25.py,Apex Core,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_BotA_WideTrail25_SL10,user_data/strategies/Apex_BotA_WideTrail25_SL10.py,Apex Core,1h,-0.1,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Combo_Top28_AuditedTier1_Concurrent2T,user_data/strategies/Apex_Combo_Top28_AuditedTier1_Concurrent2T.py,Multi-Signal Ensemble,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Combo_Top28_AuditedTier1_Concurrent2T_Stressed,user_data/strategies/Apex_Combo_Top28_AuditedTier1_Concurrent2T_Stressed.py,Multi-Signal Ensemble,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Combo_Top28_AuditedTier1_Max1T,user_data/strategies/Apex_Combo_Top28_AuditedTier1_Max1T.py,Multi-Signal Ensemble,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Combo_Top28_Naive166k_Max1T,user_data/strategies/Apex_Combo_Top28_Naive166k_Max1T.py,Multi-Signal Ensemble,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Combo_Top28_NewsExtreme_Veto,user_data/strategies/Apex_Combo_Top28_NewsExtreme_Veto.py,Multi-Signal Ensemble,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Combo_Top28_NewsSentiment_Confirmed,user_data/strategies/Apex_Combo_Top28_NewsSentiment_Confirmed.py,Multi-Signal Ensemble,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Combo_Top28_NewsVoting_Engine,user_data/strategies/Apex_Combo_Top28_NewsVoting_Engine.py,Multi-Signal Ensemble,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Discovery_Hybrid_Runner,user_data/strategies/Apex_Discovery_Hybrid_Runner.py,Hybrid Runner,1h,-0.045,True,False,False,ATR;EMA;RSI;SMA,True,Compatible
+Apex_Discovery_MeanReversion_BB,user_data/strategies/Apex_Discovery_MeanReversion_BB.py,Momentum / ROC,1h,-0.035,False,False,False,ADX;BBANDS;RSI;SMA,True,Compatible
+Apex_Discovery_Momentum_ROC,user_data/strategies/Apex_Discovery_Momentum_ROC.py,Momentum / ROC,1h,-0.05,True,False,False,EMA;MACD;RSI;SMA,True,Compatible
+Apex_Discovery_RegimeAdaptive,user_data/strategies/Apex_Discovery_RegimeAdaptive.py,Regime Adaptive,1h,-0.045,True,False,False,ADX;ATR;BBANDS;EMA;RSI;SMA,True,Compatible
+Apex_Discovery_TrendPullback_EMA,user_data/strategies/Apex_Discovery_TrendPullback_EMA.py,Trend Following,1h,-0.04,True,False,False,ADX;ATR;EMA;RSI;SMA,True,Compatible
+Apex_Discovery_VolBreakout_ATR,user_data/strategies/Apex_Discovery_VolBreakout_ATR.py,Volatility Expansion,1h,-0.045,True,False,False,ATR;EMA;RSI;SMA,True,Compatible
+Apex_Pullback_LowStop,user_data/strategies/Apex_Pullback_LowStop.py,Trend Following,5m,-0.045,False,True,False,ATR;EMA;RSI,True,Compatible
+_Apex_Top50_Base,user_data/strategies/Apex_Top50_Explorer.py,Apex Core,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Top50_TargetRoi40_Max2T,user_data/strategies/Apex_Top50_TargetRoi40_Max2T.py,Apex Core,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Top50_TargetRoi40_Max2T_ATRStop,user_data/strategies/Apex_Top50_TargetRoi40_Max2T_ATRStop.py,Apex Core,1h,-0.1,True,True,False,ATR;EMA;RSI,True,Compatible
+Apex_Top50_TargetRoi40_Max2T_SL02,user_data/strategies/Apex_Top50_TargetRoi40_Max2T_SL02.py,Apex Core,1h,-0.02,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Top50_TargetRoi40_Max2T_SL03,user_data/strategies/Apex_Top50_TargetRoi40_Max2T_SL03.py,Apex Core,1h,-0.03,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Top50_TargetRoi40_Max2T_SL04,user_data/strategies/Apex_Top50_TargetRoi40_Max2T_SL04.py,Apex Core,1h,-0.04,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Top50_TargetRoi40_Max2T_SL05,user_data/strategies/Apex_Top50_TargetRoi40_Max2T_SL05.py,Apex Core,1h,-0.05,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Top50_TargetRoi40_Max2T_SL06,user_data/strategies/Apex_Top50_TargetRoi40_Max2T_SL06.py,Apex Core,1h,-0.06,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Top50_TargetRoi40_Max2T_SL075,user_data/strategies/Apex_Top50_TargetRoi40_Max2T_SL075.py,Apex Core,1h,-0.075,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Top50_TargetRoi40_Max2T_SL09,user_data/strategies/Apex_Top50_TargetRoi40_Max2T_SL09.py,Apex Core,1h,-0.09,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Top50_TargetRoi40_Max2T_SL10,user_data/strategies/Apex_Top50_TargetRoi40_Max2T_SL10.py,Apex Core,1h,-0.1,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Top50_TargetRoi40_Max2T_SL12,user_data/strategies/Apex_Top50_TargetRoi40_Max2T_SL12.py,Apex Core,1h,-0.12,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Top50_TargetRoi40_Runner45,user_data/strategies/Apex_Top50_TargetRoi40_Runner45.py,Hybrid Runner,1h,-0.09,True,True,False,ATR;EMA;RSI,True,Compatible
+Apex_Top50_TightTrail_Max3T,user_data/strategies/Apex_Top50_TightTrail_Max3T.py,Apex Core,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Top5_8Pair_Atr176_Surge1219,user_data/strategies/Apex_Top5_8Pair_Atr176_Surge1219.py,Volatility Expansion,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_TrendPullback_V4,user_data/strategies/Apex_TrendPullback_V4.py,Trend Following,5m,-0.04,False,True,False,ADX;ATR;BBANDS;EMA;RSI,True,Compatible
+Apex_V2_LowRisk_MaxCapture,user_data/strategies/Apex_V2_LowRisk_MaxCapture.py,Apex Core,5m,-0.06,False,True,False,ADX;ATR;EMA;RSI,True,Compatible
+Apex_V3_RapidScalp_Champion,user_data/strategies/Apex_V3_RapidScalp_Champion.py,Apex Core,5m,-0.045,False,True,False,ADX;ATR;EMA;RSI,True,Compatible
+Apex_V3_TightTrail_025,user_data/strategies/Apex_V3_TightTrail_025.py,Apex Core,1h,-0.03,False,True,False,ATR;EMA;RSI,True,Compatible
+Apex_V3_TightTrail_030,user_data/strategies/Apex_V3_TightTrail_030.py,Apex Core,1h,-0.03,False,True,False,ATR;EMA;RSI,True,Compatible
+Apex_V3_TightTrail_04,user_data/strategies/Apex_V3_TightTrail_04.py,Apex Core,1h,-0.045,False,True,False,ATR;EMA;RSI,True,Compatible
+Apex_V3_TightTrail_040,user_data/strategies/Apex_V3_TightTrail_040.py,Apex Core,1h,-0.03,False,True,False,ATR;EMA;RSI,True,Compatible
+Apex_VolatilityExpansion_V4,user_data/strategies/Apex_VolatilityExpansion_V4.py,Volatility Expansion,5m,-0.045,False,True,False,ATR;BBANDS;EMA;RSI,True,Compatible
+BbandRsiMeanReversion,user_data/strategies/BbandRsiMeanReversion.py,Momentum / ROC,5m,-0.05,True,False,False,RSI,True,Compatible
+Best_VolBreakout2xModerate,user_data/strategies/Best_VolBreakout2xModerate.py,Volatility Expansion,1h,-0.1,True,False,False,ATR;EMA;RSI;SMA,True,Compatible
+Best_VolBreakout3xModerate,user_data/strategies/Best_VolBreakout3xModerate.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI;SMA,True,Compatible
+Best_VolBreakout3xWide,user_data/strategies/Best_VolBreakout3xWide.py,Volatility Expansion,1h,-0.3,True,False,False,ATR;EMA;RSI;SMA,True,Compatible
+VolBreakout3x_CC_GridBase,user_data/strategies/CloseConfirm_Grid_SL_TP.py,Volatility Expansion,1h,-0.15,False,False,False,ATR;EMA;RSI,True,Compatible
+CryptoFuturesHedgeStrategy,user_data/strategies/CryptoFuturesHedgeStrategy.py,General,30m,-0.03,True,False,False,ATR;EMA;RSI;SMA,True,Review Required
+EMAPullbackTrendStrategy,user_data/strategies/EMAPullbackTrendStrategy.py,Trend Following,5m,-0.04,True,False,False,ATR;EMA;RSI,True,Compatible
+EmaSupertrendFuturesStrategy,user_data/strategies/EmaSupertrendFuturesStrategy.py,Trend Following,1h,-0.028,True,False,False,ADX;ATR;EMA;RSI;SMA,True,Compatible
+EMA_ADX_Trend,user_data/strategies/EMA_ADX_Trend.py,Trend Following,5m,-0.05,False,False,False,ADX;EMA;RSI,True,Compatible
+FrequentScalpRiskStrategy,user_data/strategies/FrequentScalpRiskStrategy.py,General,5m,-0.035,True,False,False,EMA;RSI;SMA;STOCH,True,Compatible
+FSampleStrategy_5m1h,user_data/strategies/FSampleStrategy_5m1h.py,General,5m,-0.05,False,False,False,EMA;RSI;SMA,True,Compatible
+MacdEmaTrendStrategy,user_data/strategies/MacdEmaTrendStrategy.py,Trend Following,1h,-0.04,True,False,False,ATR;EMA;MACD;RSI;SMA,True,Compatible
+MACD_Volume_Breakout,user_data/strategies/MACD_Volume_Breakout.py,Volatility Expansion,5m,-0.05,False,False,False,MACD;RSI,True,Compatible
+RsiDivergenceReversalStrategy,user_data/strategies/RsiDivergenceReversalStrategy.py,Momentum / ROC,30m,-0.035,True,False,False,EMA;RSI,True,Review Required
+RSI_BB_MeanReversion,user_data/strategies/RSI_BB_MeanReversion.py,Momentum / ROC,5m,-0.05,False,False,False,RSI,True,Compatible
+SampleStrategy,user_data/strategies/sample_strategy.py,General,5m,-0.1,False,False,False,ADX;EMA;MACD;RSI;SAR;SMA;STOCH,True,Compatible
+SupertrendRsiStrategy,user_data/strategies/SupertrendRsiStrategy.py,Trend Following,30m,-0.035,True,False,False,ATR;EMA;RSI;SMA,True,Review Required
+Supertrend_ATR_Trend,user_data/strategies/Supertrend_ATR_Trend.py,Trend Following,5m,-0.05,False,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout10xModerate,user_data/strategies/VolBreakout10xModerate.py,Volatility Expansion,1h,-0.04,True,False,False,ATR;EMA;RSI;SMA,True,Compatible
+VolBreakout10xTight,user_data/strategies/VolBreakout10xTight.py,Volatility Expansion,1h,-0.025,True,False,False,ATR;EMA;RSI;SMA,True,Compatible
+VolBreakout10xWide,user_data/strategies/VolBreakout10xWide.py,Volatility Expansion,1h,-0.06,True,False,False,ATR;EMA;RSI;SMA,True,Compatible
+VolBreakout2xModerate,user_data/strategies/VolBreakout2xModerate.py,Volatility Expansion,1h,-0.1,True,False,False,ATR;EMA;RSI;SMA,True,Compatible
+VolBreakout2xTight,user_data/strategies/VolBreakout2xTight.py,Volatility Expansion,1h,-0.03,True,False,False,ATR;EMA;RSI;SMA,True,Compatible
+VolBreakout3xModerate,user_data/strategies/VolBreakout3xModerate.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI;SMA,True,Compatible
+VolBreakout3xTight,user_data/strategies/VolBreakout3xTight.py,Volatility Expansion,1h,-0.05,True,False,False,ATR;EMA;RSI;SMA,True,Compatible
+VolBreakout3xWide,user_data/strategies/VolBreakout3xWide.py,Volatility Expansion,1h,-0.3,True,False,False,ATR;EMA;RSI;SMA,True,Compatible
+VolBreakout3x_CC_EarlyProtect_0_8pct,user_data/strategies/VolBreakout3x_CC_EarlyProtect_0_8pct.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_CloseConfirm_Control,user_data/strategies/VolBreakout3x_CloseConfirm_Control.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Hybrid_CloseConfirm_TP5,user_data/strategies/VolBreakout3x_Hybrid_CloseConfirm_TP5.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_AdxTrendFilter_Ratchet75,user_data/strategies/VolBreakout3x_Scen_AdxTrendFilter_Ratchet75.py,Volatility Expansion,1h,-0.15,True,False,False,ADX;ATR;EMA;MACD;RSI,True,Compatible
+VolBreakout3x_Scen_AlphaCompounding_Ratchet75_T32,user_data/strategies/VolBreakout3x_Scen_AlphaCompounding_Ratchet75_T32.py,Volatility Expansion,1h,-0.15,True,False,False,ADX;ATR;EMA;MACD;RSI,True,Compatible
+VolBreakout3x_Scen_AlphaCompounding_Ratchet76,user_data/strategies/VolBreakout3x_Scen_AlphaCompounding_Ratchet76.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_AlphaRatchet74_MicroTrail31,user_data/strategies/VolBreakout3x_Scen_AlphaRatchet74_MicroTrail31.py,Volatility Expansion,1h,-0.15,True,False,False,ADX;ATR;EMA;MACD;RSI,True,Compatible
+VolBreakout3x_Scen_AlphaRatchet76_MicroTrail32,user_data/strategies/VolBreakout3x_Scen_AlphaRatchet76_MicroTrail32.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_AlphaRatchet77_MicroTrail33,user_data/strategies/VolBreakout3x_Scen_AlphaRatchet77_MicroTrail33.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Apex120k_Surge1227_MicroTrail310,user_data/strategies/VolBreakout3x_Scen_Apex120k_Surge1227_MicroTrail310.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Apex120k_Surge1228_MicroTrail310,user_data/strategies/VolBreakout3x_Scen_Apex120k_Surge1228_MicroTrail310.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Apex120k_Surge1228_MicroTrail312,user_data/strategies/VolBreakout3x_Scen_Apex120k_Surge1228_MicroTrail312.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Apex120k_Surge1229_MicroTrail310,user_data/strategies/VolBreakout3x_Scen_Apex120k_Surge1229_MicroTrail310.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Apex120k_Surge1229_MicroTrail312,user_data/strategies/VolBreakout3x_Scen_Apex120k_Surge1229_MicroTrail312.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Apex120k_Surge1230_MicroTrail308,user_data/strategies/VolBreakout3x_Scen_Apex120k_Surge1230_MicroTrail308.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Apex120k_Surge1230_MicroTrail310,user_data/strategies/VolBreakout3x_Scen_Apex120k_Surge1230_MicroTrail310.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Apex120k_Surge1231_MicroTrail310,user_data/strategies/VolBreakout3x_Scen_Apex120k_Surge1231_MicroTrail310.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Band160_Ratchet,user_data/strategies/VolBreakout3x_Scen_Band160_Ratchet.py,Volatility Expansion,1h,-0.15,True,False,False,ADX;ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_BullCandle_MicroTrail33,user_data/strategies/VolBreakout3x_Scen_BullCandle_MicroTrail33.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_BullCandle_Ratchet76,user_data/strategies/VolBreakout3x_Scen_BullCandle_Ratchet76.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_DualEma_Ratchet77,user_data/strategies/VolBreakout3x_Scen_DualEma_Ratchet77.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_DualEma_TrendConfirm,user_data/strategies/VolBreakout3x_Scen_DualEma_TrendConfirm.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_DualKeltner_VolumeSurge,user_data/strategies/VolBreakout3x_Scen_DualKeltner_VolumeSurge.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_EmaAlign_Ratchet76,user_data/strategies/VolBreakout3x_Scen_EmaAlign_Ratchet76.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_EmaSlope_MicroTrail34,user_data/strategies/VolBreakout3x_Scen_EmaSlope_MicroTrail34.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_EmaSlope_Ratchet75,user_data/strategies/VolBreakout3x_Scen_EmaSlope_Ratchet75.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_EmaSlope_Ratchet76,user_data/strategies/VolBreakout3x_Scen_EmaSlope_Ratchet76.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_HighVelocity_MicroTrail30,user_data/strategies/VolBreakout3x_Scen_HighVelocity_MicroTrail30.py,Volatility Expansion,1h,-0.15,True,False,False,ADX;ATR;EMA;MACD;RSI,True,Compatible
+VolBreakout3x_Scen_HighWinRate_Ratchet76_T30,user_data/strategies/VolBreakout3x_Scen_HighWinRate_Ratchet76_T30.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_HyperCompounding_Ratchet72,user_data/strategies/VolBreakout3x_Scen_HyperCompounding_Ratchet72.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_HyperSurge_Ratchet80,user_data/strategies/VolBreakout3x_Scen_HyperSurge_Ratchet80.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_MacdHistConfirm_Ratchet73,user_data/strategies/VolBreakout3x_Scen_MacdHistConfirm_Ratchet73.py,Volatility Expansion,1h,-0.15,True,False,False,ADX;ATR;EMA;MACD;RSI,True,Compatible
+VolBreakout3x_Scen_MaxProfit_Ratchet78,user_data/strategies/VolBreakout3x_Scen_MaxProfit_Ratchet78.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_MegaAlpha120k_MicroTrail308_Ratchet76,user_data/strategies/VolBreakout3x_Scen_MegaAlpha120k_MicroTrail308_Ratchet76.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_MegaAlpha120k_Ratchet758_Trail310,user_data/strategies/VolBreakout3x_Scen_MegaAlpha120k_Ratchet758_Trail310.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_MegaAlpha120k_Ratchet762_Trail312,user_data/strategies/VolBreakout3x_Scen_MegaAlpha120k_Ratchet762_Trail312.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_MegaAlpha120k_Surge1230_MicroTrail312,user_data/strategies/VolBreakout3x_Scen_MegaAlpha120k_Surge1230_MicroTrail312.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_MegaAlpha120k_Surge1232_MicroTrail310,user_data/strategies/VolBreakout3x_Scen_MegaAlpha120k_Surge1232_MicroTrail310.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_MegaAlpha120k_Surge1232_MicroTrail312,user_data/strategies/VolBreakout3x_Scen_MegaAlpha120k_Surge1232_MicroTrail312.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_MegaAlpha120k_Surge1232_MicroTrail315,user_data/strategies/VolBreakout3x_Scen_MegaAlpha120k_Surge1232_MicroTrail315.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_MegaAlpha120k_Surge1233_MicroTrail311,user_data/strategies/VolBreakout3x_Scen_MegaAlpha120k_Surge1233_MicroTrail311.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_MegaAlpha120k_Surge1234_MicroTrail312,user_data/strategies/VolBreakout3x_Scen_MegaAlpha120k_Surge1234_MicroTrail312.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_MegaAlpha120k_Surge1235_MicroTrail310,user_data/strategies/VolBreakout3x_Scen_MegaAlpha120k_Surge1235_MicroTrail310.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_MegaAlpha120k_Surge1235_MicroTrail312,user_data/strategies/VolBreakout3x_Scen_MegaAlpha120k_Surge1235_MicroTrail312.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_MegaAlpha120k_Surge1236_MicroTrail312,user_data/strategies/VolBreakout3x_Scen_MegaAlpha120k_Surge1236_MicroTrail312.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_MegaAlpha120k_Surge1237_MicroTrail310,user_data/strategies/VolBreakout3x_Scen_MegaAlpha120k_Surge1237_MicroTrail310.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_MegaAlpha120k_Surge1237_MicroTrail312,user_data/strategies/VolBreakout3x_Scen_MegaAlpha120k_Surge1237_MicroTrail312.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_MicroTrail_Surge126,user_data/strategies/VolBreakout3x_Scen_MicroTrail_Surge126.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_PrecisionRatchet72_MicroTrail29,user_data/strategies/VolBreakout3x_Scen_PrecisionRatchet72_MicroTrail29.py,Volatility Expansion,1h,-0.15,True,False,False,ADX;ATR;EMA;MACD;RSI,True,Compatible
+VolBreakout3x_Scen_PrecisionRatchet76_T33,user_data/strategies/VolBreakout3x_Scen_PrecisionRatchet76_T33.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_RsiBand_DynamicRatchet,user_data/strategies/VolBreakout3x_Scen_RsiBand_DynamicRatchet.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_RsiCorridor_Ratchet76,user_data/strategies/VolBreakout3x_Scen_RsiCorridor_Ratchet76.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_StepDecayROI,user_data/strategies/VolBreakout3x_Scen_StepDecayROI.py,Volatility Expansion,1h,-0.15,True,False,False,ADX;ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_StepRoi_Ratchet75,user_data/strategies/VolBreakout3x_Scen_StepRoi_Ratchet75.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_SuperCompounding_Ratchet75,user_data/strategies/VolBreakout3x_Scen_SuperCompounding_Ratchet75.py,Volatility Expansion,1h,-0.15,True,False,False,ADX;ATR;EMA;MACD;RSI,True,Compatible
+VolBreakout3x_Scen_Surge125_MicroTrail33,user_data/strategies/VolBreakout3x_Scen_Surge125_MicroTrail33.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_TightBuffer_Surge124,user_data/strategies/VolBreakout3x_Scen_TightBuffer_Surge124.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_TightCorridor95_Ratchet71,user_data/strategies/VolBreakout3x_Scen_TightCorridor95_Ratchet71.py,Volatility Expansion,1h,-0.15,True,False,False,ADX;ATR;EMA;MACD;RSI,True,Compatible
+VolBreakout3x_Scen_TightCorridor_MaxGain,user_data/strategies/VolBreakout3x_Scen_TightCorridor_MaxGain.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_TightSL_12pct,user_data/strategies/VolBreakout3x_Scen_TightSL_12pct.py,Volatility Expansion,1h,-0.12,True,False,False,ADX;ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_TrendADX,user_data/strategies/VolBreakout3x_Scen_TrendADX.py,Volatility Expansion,1h,-0.15,True,False,False,ADX;ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_TrendMomentum_Ratchet75,user_data/strategies/VolBreakout3x_Scen_TrendMomentum_Ratchet75.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_UltraAlpha80k_AtrExpansion_Ratchet76,user_data/strategies/VolBreakout3x_Scen_UltraAlpha80k_AtrExpansion_Ratchet76.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_UltraAlpha80k_EmaTrendConfirm_Ratchet76,user_data/strategies/VolBreakout3x_Scen_UltraAlpha80k_EmaTrendConfirm_Ratchet76.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_UltraAlpha80k_GreenCandle_Ratchet76,user_data/strategies/VolBreakout3x_Scen_UltraAlpha80k_GreenCandle_Ratchet76.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_UltraAlpha80k_MicroTrail315_Ratchet76,user_data/strategies/VolBreakout3x_Scen_UltraAlpha80k_MicroTrail315_Ratchet76.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_UltraAlpha80k_RsiCorridor54_Ratchet76,user_data/strategies/VolBreakout3x_Scen_UltraAlpha80k_RsiCorridor54_Ratchet76.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_UltraAlpha80k_Surge1232_Ratchet76,user_data/strategies/VolBreakout3x_Scen_UltraAlpha80k_Surge1232_Ratchet76.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_UltraAlpha80k_Surge1235_Ratchet76,user_data/strategies/VolBreakout3x_Scen_UltraAlpha80k_Surge1235_Ratchet76.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_UltraAlpha80k_Surge1236_Ratchet76,user_data/strategies/VolBreakout3x_Scen_UltraAlpha80k_Surge1236_Ratchet76.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_UltraAlpha80k_Surge1237_Ratchet76,user_data/strategies/VolBreakout3x_Scen_UltraAlpha80k_Surge1237_Ratchet76.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_UltraAlpha80k_Surge1238_Ratchet755,user_data/strategies/VolBreakout3x_Scen_UltraAlpha80k_Surge1238_Ratchet755.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_UltraAlpha80k_Surge1238_Ratchet765,user_data/strategies/VolBreakout3x_Scen_UltraAlpha80k_Surge1238_Ratchet765.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_UltraAlpha80k_Vol1234_Ratchet76,user_data/strategies/VolBreakout3x_Scen_UltraAlpha80k_Vol1234_Ratchet76.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_UltraRatchet,user_data/strategies/VolBreakout3x_Scen_UltraRatchet.py,Volatility Expansion,1h,-0.15,True,False,False,ADX;ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_VolExpansion_Ratchet72,user_data/strategies/VolBreakout3x_Scen_VolExpansion_Ratchet72.py,Volatility Expansion,1h,-0.15,True,False,False,ADX;ATR;EMA;MACD;RSI,True,Compatible
+VolBreakout3x_Scen_VolumeSurge_124_Ratchet76,user_data/strategies/VolBreakout3x_Scen_VolumeSurge_124_Ratchet76.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_VolumeSurge_125_Ratchet75,user_data/strategies/VolBreakout3x_Scen_VolumeSurge_125_Ratchet75.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_VolumeSurge_130,user_data/strategies/VolBreakout3x_Scen_VolumeSurge_130.py,Volatility Expansion,1h,-0.15,True,False,False,ADX;ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_VolumeSurge_RsiCorridor,user_data/strategies/VolBreakout3x_Scen_VolumeSurge_RsiCorridor.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_WinRate95_DualRsi_Ratchet76,user_data/strategies/VolBreakout3x_Scen_WinRate95_DualRsi_Ratchet76.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_WinRate95_MicroRatchet70,user_data/strategies/VolBreakout3x_Scen_WinRate95_MicroRatchet70.py,Volatility Expansion,1h,-0.15,True,False,False,ADX;ATR;EMA;MACD;RSI,True,Compatible
+VolBreakout3x_Scen_WinRate95_Ratchet75_T31,user_data/strategies/VolBreakout3x_Scen_WinRate95_Ratchet75_T31.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_WinRate95_Ratchet76_T31,user_data/strategies/VolBreakout3x_Scen_WinRate95_Ratchet76_T31.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_WinRate95_VolSurge123_Ratchet76,user_data/strategies/VolBreakout3x_Scen_WinRate95_VolSurge123_Ratchet76.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_DynamicRatchet_Surge1221,user_data/strategies/VolBreakout3x_Scen_Zenith200k_DynamicRatchet_Surge1221.py,Volatility Expansion,1h,-0.15,False,True,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Lev33_Surge1220_Trail302,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Lev33_Surge1220_Trail302.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Lev35_Surge1220_Trail302,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Lev35_Surge1220_Trail302.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Lev35_Surge1222_Trail305,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Lev35_Surge1222_Trail305.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Lev35_Surge1225_Trail308,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Lev35_Surge1225_Trail308.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Lev35_Surge1227_Trail310,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Lev35_Surge1227_Trail310.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Lev35_Surge1230_Trail310,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Lev35_Surge1230_Trail310.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Lev38_Surge1225_Trail308,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Lev38_Surge1225_Trail308.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Lev40_Surge1227_Trail310,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Lev40_Surge1227_Trail310.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Surge1215_MicroTrail304,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Surge1215_MicroTrail304.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Surge1218_MicroTrail305,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Surge1218_MicroTrail305.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Surge1219_MicroTrail295,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Surge1219_MicroTrail295.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Surge1219_MicroTrail301,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Surge1219_MicroTrail301.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Surge12205_MicroTrail301,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Surge12205_MicroTrail301.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Surge1220_MicroTrail300,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Surge1220_MicroTrail300.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Surge1220_MicroTrail3014,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Surge1220_MicroTrail3014.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Surge1220_MicroTrail302,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Surge1220_MicroTrail302.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Surge1220_MicroTrail305,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Surge1220_MicroTrail305.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Surge1220_Offset74_Trail302,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Surge1220_Offset74_Trail302.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Surge1220_Offset78_Trail302,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Surge1220_Offset78_Trail302.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Surge12212_MicroTrail301,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Surge12212_MicroTrail301.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Surge1221_MicroTrail280,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Surge1221_MicroTrail280.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Surge1221_MicroTrail285,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Surge1221_MicroTrail285.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Surge1221_MicroTrail290,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Surge1221_MicroTrail290.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Surge1221_MicroTrail295,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Surge1221_MicroTrail295.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Surge1221_MicroTrail301,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Surge1221_MicroTrail301.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Surge1221_MicroTrail3012,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Surge1221_MicroTrail3012.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Surge1221_MicroTrail3015,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Surge1221_MicroTrail3015.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Surge1221_MicroTrail3018,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Surge1221_MicroTrail3018.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Surge1221_Offset75_Trail301,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Surge1221_Offset75_Trail301.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Surge1221_Offset77_Trail301,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Surge1221_Offset77_Trail301.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Surge1221_Trail301_SL10,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Surge1221_Trail301_SL10.py,Volatility Expansion,1h,-0.1,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Surge1221_Trail301_SL12,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Surge1221_Trail301_SL12.py,Volatility Expansion,1h,-0.12,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Surge1222_MicroTrail306,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Surge1222_MicroTrail306.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Surge1224_MicroTrail306,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Surge1224_MicroTrail306.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Surge1225_MicroTrail300,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Surge1225_MicroTrail300.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_Surge1225_MicroTrail305,user_data/strategies/VolBreakout3x_Scen_Zenith200k_Surge1225_MicroTrail305.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith200k_TrendAlign_Surge1220,user_data/strategies/VolBreakout3x_Scen_Zenith200k_TrendAlign_Surge1220.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith_30m_Surge1221_Trail301,user_data/strategies/VolBreakout3x_Scen_Zenith_30m_Surge1221_Trail301.py,Volatility Expansion,30m,-0.15,True,False,False,ATR;EMA;RSI,True,Review Required
+VolBreakout3x_Scen_Zenith_30m_Surge1230_Trail310,user_data/strategies/VolBreakout3x_Scen_Zenith_30m_Surge1230_Trail310.py,Volatility Expansion,30m,-0.15,True,False,False,ATR;EMA;RSI,True,Review Required
+VolBreakout3x_Scen_Zenith_Concurrent2T_Surge1221_Trail301,user_data/strategies/VolBreakout3x_Scen_Zenith_Concurrent2T_Surge1221_Trail301.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith_Concurrent2T_Surge1227_Trail310,user_data/strategies/VolBreakout3x_Scen_Zenith_Concurrent2T_Surge1227_Trail310.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith_Surge1220_Offset735_Trail301,user_data/strategies/VolBreakout3x_Scen_Zenith_Surge1220_Offset735_Trail301.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith_Surge1220_Offset745_Trail301,user_data/strategies/VolBreakout3x_Scen_Zenith_Surge1220_Offset745_Trail301.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith_Surge1220_Offset750_Trail301,user_data/strategies/VolBreakout3x_Scen_Zenith_Surge1220_Offset750_Trail301.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_Scen_Zenith_Surge1221_Offset745_Trail301,user_data/strategies/VolBreakout3x_Scen_Zenith_Surge1221_Offset745_Trail301.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout3x_TargetPlus_4_8,user_data/strategies/VolBreakout3x_TargetPlus_4_8.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+VolBreakout5xModerate,user_data/strategies/VolBreakout5xModerate.py,Volatility Expansion,1h,-0.08,True,False,False,ATR;EMA;RSI;SMA,True,Compatible
+VolBreakout5xTight,user_data/strategies/VolBreakout5xTight.py,Volatility Expansion,1h,-0.04,True,False,False,ATR;EMA;RSI;SMA,True,Compatible
+VolBreakout5xWide,user_data/strategies/VolBreakout5xWide.py,Volatility Expansion,1h,-0.12,True,False,False,ATR;EMA;RSI;SMA,True,Compatible
+VolBreakoutAlpha3x,user_data/strategies/VolBreakoutAlpha3x.py,Volatility Expansion,1h,-0.12,True,False,False,ATR;EMA;RSI;SMA,True,Compatible
+VolBreakoutAlpha5x,user_data/strategies/VolBreakoutAlpha5x.py,Volatility Expansion,1h,-0.075,True,False,False,ATR;EMA;RSI;SMA,True,Compatible
+VolBreakoutFutures2xWideStop,user_data/strategies/VolBreakoutFutures2xWideStop.py,Volatility Expansion,1h,-0.3,True,False,False,ATR;EMA;RSI;SMA,True,Compatible
+VolBreakoutFutures3xStrategy,user_data/strategies/VolBreakoutFutures3xStrategy.py,Volatility Expansion,1h,-0.025,True,False,False,ATR;EMA;RSI;SMA,True,Compatible
+VolBreakoutFutures3xWideStop,user_data/strategies/VolBreakoutFutures3xWideStop.py,Volatility Expansion,1h,-0.3,True,False,False,ATR;EMA;RSI;SMA,True,Compatible
+VolBreakoutFuturesStrategy,user_data/strategies/VolBreakoutFuturesStrategy.py,Volatility Expansion,1h,-0.03,True,False,False,ATR;EMA;RSI;SMA,True,Compatible
+VolBreakoutKeltnerStrategy,user_data/strategies/VolBreakoutKeltnerStrategy.py,Volatility Expansion,1h,-0.03,True,False,False,ATR;EMA;RSI;SMA,True,Compatible
+Apex_Atr176_Unrestricted,user_data/strategies/execution_aware/Apex_Atr176_Variants.py,Apex Core,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_MicroTrail288_Unrestricted,user_data/strategies/execution_aware/Apex_MicroTrail288_Variants.py,Apex Core,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+BTC_ETH_LiquidityFirst_Breakout,user_data/strategies/execution_aware/BTC_ETH_LiquidityFirst_Breakout.py,General,1h,-0.1,True,False,False,ATR;EMA;RSI,True,Compatible
+LiquidityAdjusted_VolBreakout,user_data/strategies/execution_aware/LiquidityAdjusted_VolBreakout.py,Volatility Expansion,1h,-0.13,True,False,False,ATR;EMA;RSI,True,Compatible
+RegimeAdaptive_PortfolioSelector,user_data/strategies/execution_aware/RegimeAdaptive_PortfolioSelector.py,Regime Adaptive,1h,-0.12,True,False,False,ADX;ATR;EMA;RSI,True,Compatible
+TopVolume_DynamicAltcoin_Momentum,user_data/strategies/execution_aware/TopVolume_DynamicAltcoin_Momentum.py,Volatility Expansion,1h,-0.12,True,False,False,ATR;EMA;MACD;RSI,True,Compatible
+TrendPullback_Continuation,user_data/strategies/execution_aware/TrendPullback_Continuation.py,Trend Following,1h,-0.11,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Altcoin_AllStar10_Atr176_Surge1219,user_data/strategies/original_champions/Apex_Altcoin_AllStar10_Atr176_Surge1219.py,Volatility Expansion,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Altcoin_AllStar10_MicroTrail288_Roi044,user_data/strategies/original_champions/Apex_Altcoin_AllStar10_MicroTrail288_Roi044.py,Apex Core,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Altcoin_8Pair_Apex_Hybrid_Trail292,user_data/strategies/tournament/Altcoin_8Pair_Apex_Hybrid_Trail292.py,Hybrid Runner,1h,-0.15,True,False,False,ATR;BBANDS;EMA;MACD;RSI,True,Compatible
+Altcoin_8Pair_AtrExpansion_Trail298,user_data/strategies/tournament/Altcoin_8Pair_AtrExpansion_Trail298.py,General,1h,-0.15,True,False,False,ATR;BBANDS;EMA;MACD;RSI,True,Compatible
+Altcoin_AllStar5_AtrExpansion_Trail298,user_data/strategies/tournament/Altcoin_AllStar5_AtrExpansion_Trail298.py,General,1h,-0.15,True,False,False,ATR;BBANDS;EMA;MACD;RSI,True,Compatible
+Altcoin_BollingerKeltner_SqueezeBreakout,user_data/strategies/tournament/Altcoin_BollingerKeltner_SqueezeBreakout.py,Channel Breakout,1h,-0.15,True,False,False,ATR;BBANDS;EMA;MACD;RSI,True,Compatible
+Altcoin_DynamicAtr_VolSurge121_Trail296,user_data/strategies/tournament/Altcoin_DynamicAtr_VolSurge121_Trail296.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;BBANDS;EMA;MACD;RSI,True,Compatible
+Altcoin_EmaTrend_AtrFilter_Trail300,user_data/strategies/tournament/Altcoin_EmaTrend_AtrFilter_Trail300.py,Trend Following,1h,-0.15,True,False,False,ATR;BBANDS;EMA;MACD;RSI,True,Compatible
+Altcoin_KcRsiBand_MicroTrail290_Roi044,user_data/strategies/tournament/Altcoin_KcRsiBand_MicroTrail290_Roi044.py,Momentum / ROC,1h,-0.15,True,False,False,ATR;BBANDS;EMA;MACD;RSI,True,Compatible
+Altcoin_MacdMomentum_Surge122_Trail295,user_data/strategies/tournament/Altcoin_MacdMomentum_Surge122_Trail295.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;BBANDS;EMA;MACD;RSI,True,Compatible
+Altcoin_RelativeVolume_MicroTrail294,user_data/strategies/tournament/Altcoin_RelativeVolume_MicroTrail294.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;BBANDS;EMA;MACD;RSI,True,Compatible
+Altcoin_UltraAlpha_WideCorridor_Trail296,user_data/strategies/tournament/Altcoin_UltraAlpha_WideCorridor_Trail296.py,General,1h,-0.15,True,False,False,ATR;BBANDS;EMA;MACD;RSI,True,Compatible
+Apex_Altcoin_AllStar10_Atr174_Surge1218,user_data/strategies/tournament/Apex_Altcoin_AllStar10_Atr174_Surge1218.py,Volatility Expansion,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Altcoin_AllStar10_Kc148_Surge1218,user_data/strategies/tournament/Apex_Altcoin_AllStar10_Kc148_Surge1218.py,Volatility Expansion,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Altcoin_Hybrid9_LowCap50M_Atr176,user_data/strategies/tournament/Apex_Altcoin_Hybrid9_LowCap50M_Atr176.py,Hybrid Runner,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Altcoin_Hybrid9_LowCap50M_Kc148_Trail290,user_data/strategies/tournament/Apex_Altcoin_Hybrid9_LowCap50M_Kc148_Trail290.py,Hybrid Runner,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Altcoin_Hybrid9_LowCap50M_Offset72_Trail290,user_data/strategies/tournament/Apex_Altcoin_Hybrid9_LowCap50M_Offset72_Trail290.py,Hybrid Runner,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Altcoin_LowCapGems_Atr172_Trail288,user_data/strategies/tournament/Apex_Altcoin_LowCapGems_Atr172_Trail288.py,Apex Core,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Altcoin_LowCapGems_VolSurge120_Roi050,user_data/strategies/tournament/Apex_Altcoin_LowCapGems_VolSurge120_Roi050.py,Volatility Expansion,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Altcoin_TopPerformers8_Atr174_MicroTrail290,user_data/strategies/tournament/Apex_Altcoin_TopPerformers8_Atr174_MicroTrail290.py,Apex Core,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Altcoin_TopPerformers8_Atr176_Surge1219,user_data/strategies/tournament/Apex_Altcoin_TopPerformers8_Atr176_Surge1219.py,Volatility Expansion,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Altcoin_TopPerformers8_ExitRsi82_Trail292,user_data/strategies/tournament/Apex_Altcoin_TopPerformers8_ExitRsi82_Trail292.py,Momentum / ROC,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Altcoin_TopPerformers8_Kc146_Trail290,user_data/strategies/tournament/Apex_Altcoin_TopPerformers8_Kc146_Trail290.py,Apex Core,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Altcoin_TopPerformers8_Kc148_Trail292,user_data/strategies/tournament/Apex_Altcoin_TopPerformers8_Kc148_Trail292.py,Apex Core,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Altcoin_TopPerformers8_WideRsi_Roi046,user_data/strategies/tournament/Apex_Altcoin_TopPerformers8_WideRsi_Roi046.py,Momentum / ROC,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Altcoin_UltraVol10_Atr174_Surge1218,user_data/strategies/tournament/Apex_Altcoin_UltraVol10_Atr174_Surge1218.py,Volatility Expansion,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Altcoin_UltraVol10_MicroTrail288_Roi045,user_data/strategies/tournament/Apex_Altcoin_UltraVol10_MicroTrail288_Roi045.py,Volatility Expansion,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Top5_8Pair_ExitRsi85_Trail294,user_data/strategies/tournament/Apex_Top5_8Pair_ExitRsi85_Trail294.py,Momentum / ROC,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Top5_8Pair_Kc148_Trail292,user_data/strategies/tournament/Apex_Top5_8Pair_Kc148_Trail292.py,Apex Core,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Top5_8Pair_Kc152_Trail294,user_data/strategies/tournament/Apex_Top5_8Pair_Kc152_Trail294.py,Apex Core,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Top5_8Pair_Offset72_Trail290,user_data/strategies/tournament/Apex_Top5_8Pair_Offset72_Trail290.py,Apex Core,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Top5_AllStar5_AtrExp_Trail294,user_data/strategies/tournament/Apex_Top5_AllStar5_AtrExp_Trail294.py,Apex Core,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Top5_AllStar5_MicroTrail288_Roi042,user_data/strategies/tournament/Apex_Top5_AllStar5_MicroTrail288_Roi042.py,Apex Core,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Top5_AllStar5_WideRsi_Trail292,user_data/strategies/tournament/Apex_Top5_AllStar5_WideRsi_Trail292.py,Momentum / ROC,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Top5_Super6_Atr178_Surge1221,user_data/strategies/tournament/Apex_Top5_Super6_Atr178_Surge1221.py,Volatility Expansion,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Top5_Super6_AtrExp_Trail298,user_data/strategies/tournament/Apex_Top5_Super6_AtrExp_Trail298.py,Apex Core,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Top5_Super6_AtrExp_WideRsi53_77,user_data/strategies/tournament/Apex_Top5_Super6_AtrExp_WideRsi53_77.py,Momentum / ROC,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Top5_Super6_DualTrail296_Surge1222,user_data/strategies/tournament/Apex_Top5_Super6_DualTrail296_Surge1222.py,Volatility Expansion,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Top5_Super6_EmaTrend_Trail295,user_data/strategies/tournament/Apex_Top5_Super6_EmaTrend_Trail295.py,Trend Following,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Top5_Super6_FastTrail290_Atr176,user_data/strategies/tournament/Apex_Top5_Super6_FastTrail290_Atr176.py,Apex Core,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Top5_Super6_MacdConfirm_Trail296,user_data/strategies/tournament/Apex_Top5_Super6_MacdConfirm_Trail296.py,Apex Core,1h,-0.14,True,False,False,ATR;EMA;MACD;RSI,True,Compatible
+Apex_Top5_Super6_SL13_Trail294,user_data/strategies/tournament/Apex_Top5_Super6_SL13_Trail294.py,Apex Core,1h,-0.13,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Top5_Super6_Trail290_Roi044,user_data/strategies/tournament/Apex_Top5_Super6_Trail290_Roi044.py,Apex Core,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Top5_Super6_Trail292_Rsi53_77,user_data/strategies/tournament/Apex_Top5_Super6_Trail292_Rsi53_77.py,Momentum / ROC,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Top5_Super6_Trail294_Surge1220,user_data/strategies/tournament/Apex_Top5_Super6_Trail294_Surge1220.py,Volatility Expansion,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+Apex_Top5_Super6_WideRsi52_78_Trail296,user_data/strategies/tournament/Apex_Top5_Super6_WideRsi52_78_Trail296.py,Momentum / ROC,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+B17_ExitRsi80_Trail301_Surge1221,user_data/strategies/tournament/B17_ExitRsi80_Trail301_Surge1221.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+B17_ExitRsi83_Trail298_Surge1220,user_data/strategies/tournament/B17_ExitRsi83_Trail298_Surge1220.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+B17_ExitRsi84_Trail294_Atr180,user_data/strategies/tournament/B17_ExitRsi84_Trail294_Atr180.py,Momentum / ROC,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+B17_ExitRsi85_Trail301_Surge1222,user_data/strategies/tournament/B17_ExitRsi85_Trail301_Surge1222.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+B17_Hybrid_Trail290_Atr178_WideRsi_Roi044,user_data/strategies/tournament/B17_Hybrid_Trail290_Atr178_WideRsi_Roi044.py,Momentum / ROC,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+B17_Hybrid_Trail292_Rsi53_77_Roi045,user_data/strategies/tournament/B17_Hybrid_Trail292_Rsi53_77_Roi045.py,Momentum / ROC,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+B17_Hybrid_Trail296_Rsi54_76_Roi044,user_data/strategies/tournament/B17_Hybrid_Trail296_Rsi54_76_Roi044.py,Momentum / ROC,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+B17_Hybrid_Trail298_Rsi53_77_ExitRsi84,user_data/strategies/tournament/B17_Hybrid_Trail298_Rsi53_77_ExitRsi84.py,Momentum / ROC,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+B17_LowRoi042_Trail298_Surge1221,user_data/strategies/tournament/B17_LowRoi042_Trail298_Surge1221.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+B17_LowRoi044_Trail301_Surge1221,user_data/strategies/tournament/B17_LowRoi044_Trail301_Surge1221.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+B17_LowRoi045_Trail294_Atr180,user_data/strategies/tournament/B17_LowRoi045_Trail294_Atr180.py,General,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+B17_Offset72_Trail301_Surge1221,user_data/strategies/tournament/B17_Offset72_Trail301_Surge1221.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+B17_Offset73_Trail298_Surge1221,user_data/strategies/tournament/B17_Offset73_Trail298_Surge1221.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+B17_Offset78_Trail294_Atr180,user_data/strategies/tournament/B17_Offset78_Trail294_Atr180.py,General,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+B17_SL12_Trail296_Atr182,user_data/strategies/tournament/B17_SL12_Trail296_Atr182.py,General,1h,-0.12,True,False,False,ATR;EMA;RSI,True,Compatible
+B17_SL13_Trail301_Surge1221,user_data/strategies/tournament/B17_SL13_Trail301_Surge1221.py,Volatility Expansion,1h,-0.13,True,False,False,ATR;EMA;RSI,True,Compatible
+B17_SL14_Trail298_Atr180,user_data/strategies/tournament/B17_SL14_Trail298_Atr180.py,General,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+B17_Surge1218_Trail301_Atr184,user_data/strategies/tournament/B17_Surge1218_Trail301_Atr184.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+B17_Surge1219_Trail298_Atr180,user_data/strategies/tournament/B17_Surge1219_Trail298_Atr180.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+B17_Surge1222_Trail296_Atr182,user_data/strategies/tournament/B17_Surge1222_Trail296_Atr182.py,Volatility Expansion,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+B17_Surge1223_Trail294_Atr181,user_data/strategies/tournament/B17_Surge1223_Trail294_Atr181.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+B17_TightTrail290_Atr178_Surge1221,user_data/strategies/tournament/B17_TightTrail290_Atr178_Surge1221.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+B17_TightTrail292_Atr180_Surge1220,user_data/strategies/tournament/B17_TightTrail292_Atr180_Surge1220.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+B17_TightTrail294_Atr181_Surge1221,user_data/strategies/tournament/B17_TightTrail294_Atr181_Surge1221.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+B17_TightTrail296_Atr182_Surge1220,user_data/strategies/tournament/B17_TightTrail296_Atr182_Surge1220.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+B17_TightTrail298_Atr183_Surge1221,user_data/strategies/tournament/B17_TightTrail298_Atr183_Surge1221.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+B17_WideRsi52_78_Trail301_Surge1221,user_data/strategies/tournament/B17_WideRsi52_78_Trail301_Surge1221.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+B17_WideRsi53_77_Trail298_Surge1220,user_data/strategies/tournament/B17_WideRsi53_77_Trail298_Surge1220.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+B17_WideRsi53_77_Trail301_Surge1221,user_data/strategies/tournament/B17_WideRsi53_77_Trail301_Surge1221.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+B17_WideRsi54_76_Trail296_Surge1219,user_data/strategies/tournament/B17_WideRsi54_76_Trail296_Surge1219.py,Volatility Expansion,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+B18_AtrEma_Trail298_WideRsi_Roi046,user_data/strategies/tournament/B18_AtrEma_Trail298_WideRsi_Roi046.py,Trend Following,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+B18_AtrEma_Trail301_Surge1221,user_data/strategies/tournament/B18_AtrEma_Trail301_Surge1221.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+B18_AtrExpansion_Trail294_WideRsi,user_data/strategies/tournament/B18_AtrExpansion_Trail294_WideRsi.py,Momentum / ROC,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+B18_AtrExpansion_Trail298_Surge1220,user_data/strategies/tournament/B18_AtrExpansion_Trail298_Surge1220.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+B18_AtrExpansion_Trail301_Surge1221,user_data/strategies/tournament/B18_AtrExpansion_Trail301_Surge1221.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+B18_EmaSlope_Trail298_Atr180,user_data/strategies/tournament/B18_EmaSlope_Trail298_Atr180.py,Trend Following,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+B18_EmaSlope_Trail301_Surge1221,user_data/strategies/tournament/B18_EmaSlope_Trail301_Surge1221.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+B18_KcWidth_Trail298_WideRsi,user_data/strategies/tournament/B18_KcWidth_Trail298_WideRsi.py,Momentum / ROC,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+B18_KcWidth_Trail301_Surge1221,user_data/strategies/tournament/B18_KcWidth_Trail301_Surge1221.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+B18_MacdAtr_Trail298_WideRsi,user_data/strategies/tournament/B18_MacdAtr_Trail298_WideRsi.py,Momentum / ROC,1h,-0.14,True,False,False,ATR;EMA;MACD;RSI,True,Compatible
+B18_MacdAtr_Trail301_Surge1221,user_data/strategies/tournament/B18_MacdAtr_Trail301_Surge1221.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;MACD;RSI,True,Compatible
+B18_MacdConfirm_Trail294_WideRsi,user_data/strategies/tournament/B18_MacdConfirm_Trail294_WideRsi.py,Momentum / ROC,1h,-0.14,True,False,False,ATR;EMA;MACD;RSI,True,Compatible
+B18_MacdConfirm_Trail298_Atr180,user_data/strategies/tournament/B18_MacdConfirm_Trail298_Atr180.py,General,1h,-0.15,True,False,False,ATR;EMA;MACD;RSI,True,Compatible
+B18_MacdConfirm_Trail301_Surge1221,user_data/strategies/tournament/B18_MacdConfirm_Trail301_Surge1221.py,Volatility Expansion,1h,-0.15,True,False,False,ATR;EMA;MACD;RSI,True,Compatible
+B18_SteppedRoi_A_Trail301,user_data/strategies/tournament/B18_SteppedRoi_A_Trail301.py,General,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+B18_SteppedRoi_B_Trail298,user_data/strategies/tournament/B18_SteppedRoi_B_Trail298.py,General,1h,-0.15,True,False,False,ATR;EMA;RSI,True,Compatible
+B18_SteppedRoi_C_Trail294,user_data/strategies/tournament/B18_SteppedRoi_C_Trail294.py,General,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+B18_SteppedRoi_D_AggressiveTrail290,user_data/strategies/tournament/B18_SteppedRoi_D_AggressiveTrail290.py,General,1h,-0.14,True,False,False,ATR;EMA;RSI,True,Compatible
+B19_Apex200k_Lev33_SL10_Trail298_Surge1221,user_data/strategies/tournament/B19_Apex200k_Lev33_SL10_Trail298_Surge1221.py,Volatility Expansion,1h,-0.1,True,False,False,ATR;EMA;RSI,True,Compatible
+B19_Apex200k_Lev33_SL10_Trail301_Surge1221,user_data/strategies/tournament/B19_Apex200k_Lev33_SL10_Trail301_Surge1221.py,Volatility Expansion,1h,-0.1,True,False,False,ATR;EMA;RSI,True,Compatible
+B19_Apex200k_Lev33_SL11_Trail294_Atr180,user_data/strategies/tournament/B19_Apex200k_Lev33_SL11_Trail294_Atr180.py,Apex Core,1h,-0.11,True,False,False,ATR;EMA;RSI,True,Compatible
+B19_Apex200k_Lev34_SL10_Trail296_Surge1220,user_data/strategies/tournament/B19_Apex200k_Lev34_SL10_Trail296_Surge1220.py,Volatility Expansion,1h,-0.1,True,False,False,ATR;EMA;RSI,True,Compatible
+B19_Apex200k_Lev34_SL10_Trail301_Surge1221,user_data/strategies/tournament/B19_Apex200k_Lev34_SL10_Trail301_Surge1221.py,Volatility Expansion,1h,-0.1,True,False,False,ATR;EMA;RSI,True,Compatible
+B19_Apex200k_Lev34_SL11_Trail298_Surge1221,user_data/strategies/tournament/B19_Apex200k_Lev34_SL11_Trail298_Surge1221.py,Volatility Expansion,1h,-0.11,True,False,False,ATR;EMA;RSI,True,Compatible
+B19_Apex200k_Lev34_SL12_Trail292_Surge1220,user_data/strategies/tournament/B19_Apex200k_Lev34_SL12_Trail292_Surge1220.py,Volatility Expansion,1h,-0.12,True,False,False,ATR;EMA;RSI,True,Compatible
+B19_Apex200k_Lev35_ExitRsi85_SL10_Trail301,user_data/strategies/tournament/B19_Apex200k_Lev35_ExitRsi85_SL10_Trail301.py,Momentum / ROC,1h,-0.1,True,False,False,ATR;EMA;RSI,True,Compatible
+B19_Apex200k_Lev35_LowRoi044_SL10_Trail298,user_data/strategies/tournament/B19_Apex200k_Lev35_LowRoi044_SL10_Trail298.py,Apex Core,1h,-0.1,True,False,False,ATR;EMA;RSI,True,Compatible
+B19_Apex200k_Lev35_SL10_Trail290_Atr178,user_data/strategies/tournament/B19_Apex200k_Lev35_SL10_Trail290_Atr178.py,Apex Core,1h,-0.1,True,False,False,ATR;EMA;RSI,True,Compatible
+B19_Apex200k_Lev35_SL10_Trail298_Surge1220,user_data/strategies/tournament/B19_Apex200k_Lev35_SL10_Trail298_Surge1220.py,Volatility Expansion,1h,-0.1,True,False,False,ATR;EMA;RSI,True,Compatible
+B19_Apex200k_Lev35_SL10_Trail301_Surge1221,user_data/strategies/tournament/B19_Apex200k_Lev35_SL10_Trail301_Surge1221.py,Volatility Expansion,1h,-0.1,True,False,False,ATR;EMA;RSI,True,Compatible
+B19_Apex200k_Lev35_SL11_Trail296_Surge1221,user_data/strategies/tournament/B19_Apex200k_Lev35_SL11_Trail296_Surge1221.py,Volatility Expansion,1h,-0.11,True,False,False,ATR;EMA;RSI,True,Compatible
+B19_Apex200k_Lev35_SL12_Trail294_Surge1221,user_data/strategies/tournament/B19_Apex200k_Lev35_SL12_Trail294_Surge1221.py,Volatility Expansion,1h,-0.12,True,False,False,ATR;EMA;RSI,True,Compatible
+B19_Apex200k_Lev35_TightOffset72_SL10_Trail298,user_data/strategies/tournament/B19_Apex200k_Lev35_TightOffset72_SL10_Trail298.py,Apex Core,1h,-0.1,True,False,False,ATR;EMA;RSI,True,Compatible
+B19_Apex200k_Lev35_WideRsi52_78_SL10_Trail301,user_data/strategies/tournament/B19_Apex200k_Lev35_WideRsi52_78_SL10_Trail301.py,Momentum / ROC,1h,-0.1,True,False,False,ATR;EMA;RSI,True,Compatible
+B19_Apex200k_Lev35_WideRsi53_77_SL10_Trail298,user_data/strategies/tournament/B19_Apex200k_Lev35_WideRsi53_77_SL10_Trail298.py,Momentum / ROC,1h,-0.1,True,False,False,ATR;EMA;RSI,True,Compatible
+B19_Apex200k_Lev36_SL10_Trail298_Surge1221,user_data/strategies/tournament/B19_Apex200k_Lev36_SL10_Trail298_Surge1221.py,Volatility Expansion,1h,-0.1,True,False,False,ATR;EMA;RSI,True,Compatible
+B19_Apex200k_Lev36_SL10_Trail301_Surge1222,user_data/strategies/tournament/B19_Apex200k_Lev36_SL10_Trail301_Surge1222.py,Volatility Expansion,1h,-0.1,True,False,False,ATR;EMA;RSI,True,Compatible
+B19_Apex200k_Lev36_SL11_Trail295_Atr181,user_data/strategies/tournament/B19_Apex200k_Lev36_SL11_Trail295_Atr181.py,Apex Core,1h,-0.11,True,False,False,ATR;EMA;RSI,True,Compatible
